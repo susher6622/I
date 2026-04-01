@@ -1,0 +1,13 @@
+{
+  "name": "ax-ssh-panel",
+  "version": "1.0.0",
+  "description": "AX SSH Web Panel",
+  "main": "ssh-server.js",
+  "scripts": {
+    "start": "node ssh-server.js"
+  },
+  "dependencies": {
+    "ssh2": "^1.16.0",
+    "ws": "^8.18.0"
+  }
+}
